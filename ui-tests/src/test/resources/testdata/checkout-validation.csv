@@ -1,0 +1,4 @@
+description,firstName,lastName,postalCode,expectedError
+Missing first name,,lokhande,992365,Error: First Name is required
+Missing last name,tejaswi,,992365,Error: Last Name is required
+Missing postal code,tejaswi,lokhande,,Error: Postal Code is required
